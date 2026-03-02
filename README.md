@@ -1,0 +1,1 @@
+# adopptaapp-modulos-integrados
